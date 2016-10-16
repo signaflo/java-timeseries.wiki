@@ -1,1 +1,1 @@
-ARIMA models.
+*Java Time Series* is one of the few open source time series libraries that supports seasonal ARIMA modeling.
