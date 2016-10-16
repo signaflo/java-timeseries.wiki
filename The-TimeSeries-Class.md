@@ -1,0 +1,1 @@
+At the heart of the Java Time Series library is the TimeSeries class.
