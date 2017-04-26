@@ -1,9 +1,9 @@
 *Java Time Series* is one of the few open source time series libraries that supports seasonal ARIMA modeling.
 
 There are a minimum of three steps required to fit an ARIMA model, whether seasonal or non-seasonal.
-1. Build a time series (`timeseries.TimeSeries`) object with your data.
-2. Specify the model order (`timeseries.models.arima.Arima.ModelOrder`). This can be conveniently done using the `Arima.order()` static factory constructors.
-3. Build an `Arima` object, which implements the Model (`timeseries.models.Model`) interface, with the time series and the model order from the first two steps.
+1. Build a time series object with your data.
+2. Specify the model order. This can be conveniently done using static factory constructors in the Arima class.
+3. Build an Arima object with the time series and the model order from the first two steps.
 
 For an example, we'll use [debit cards](https://cran.r-project.org/web/packages/fpp/), a monthly series made available by Rob Hyndman, which can be loaded by calling `data.TestData.debitcards()`. If you have your own data stored in an array that you'd like to use instead, you can use the TimeSeries class constructors or the static convenience constructors in `timeseries.Ts`. To convert a list of doubles to an array of primitives, use the static method `data.DoubleFunctions.arrayFrom(List<Double>)`. 
 
