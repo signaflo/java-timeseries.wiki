@@ -1,0 +1,4 @@
+At the heart of the *Java Time Series* library is the `timeseries` package. Time series are mappings from observation _times_ to observation _values_. In the `TimeSeries` class, each observation time is represented as an [OffsetDateTime](https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html) from Java 8's time API, and each observation value is represented as a primitive double. 
+
+### Creating a time series.
+The bare minimum needed to create a new time series is an array of primitive doubles. For example, the simplest possible way of creating a new time series is the following: `TimeSeries series = TimeSeries.from(1, 2, 3)`. The `DoubleFunctions` class inside the `data` package contains various utility methods, all called `arrayFrom`, for creating new primitive double arrays. 
