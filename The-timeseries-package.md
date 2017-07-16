@@ -1,0 +1,1 @@
+At the heart of the *Java Time Series* library is the `timeseries` package. Time series are mappings from observation times to observation values.
