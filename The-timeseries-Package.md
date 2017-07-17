@@ -20,7 +20,7 @@ The above approach is fine when the data is nonseasonal and/or the times at whic
 ```java
 import timeseries.TestData;
 
-double[] data = TestData.ausbeerArray; // From https://www.otexts.org/fpp/
+double[] data = TestData.ausbeerArray; // From https://www.otexts.org/fpp/.
 int startYear = 1956;
 int startQuarter = 1;
 TimeSeries series = Ts.newQuarterlySeries(startYear, startQuarter, data);
