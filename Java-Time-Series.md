@@ -2,6 +2,6 @@ Java Time Series is a library for time series analysis, modeling, and forecastin
 
 ### Contents
 * [[Getting Started | Getting Started]] (in progress)
-* [[The timeseries Package | The timeseries Package]] (in progress)
+* [[The timeseries package | The timeseries package]] (in progress)
 * [[ARIMA Models | ARIMA Models]] (in progress)
 
