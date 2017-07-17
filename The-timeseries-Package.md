@@ -12,3 +12,16 @@ Collection<Integer> c = Arrays.asList(1, 2, 3);
 double[] data = arrayFrom(c);
 TimeSeries series = TimeSeries.from(data);
 ```
+
+### Including date-time information
+
+The above approach is fine when the data is nonseasonal and/or the times at which observations are made is unimportant. Otherwise, information about observation times can be provided in quite a few different ways. If the observations are made annually, monthly, or quarterly, then the static factory constructors in the Ts class can be used for very easy creation of a new series.
+
+```java
+import timeseries.TestData;
+
+double[] data = TestData.ausbeerArray; // From [Forecasting: principles and practice (https://www.otexts.org/fpp/)
+int startYear = 1956;
+int startQuarter = 1;
+TimeSeries series = Ts.newQuarterlySeries(startYear, startQuarter, data);
+```
