@@ -15,7 +15,7 @@ TimeSeries series = TimeSeries.from(data);
 
 ### Including date-time information
 
-The above approach is fine when the data is nonseasonal and/or the times at which observations are made is unimportant. Otherwise, information about observation times can be provided in quite a few different ways. If the observations are made annually, monthly, or quarterly, then the static factory constructors in the Ts class can be used for very easy creation of a new series.
+The above approach is fine when the data is nonseasonal and/or the times at which observations are made is unimportant. Otherwise, information about observation times can be provided in quite a few different ways. If the observations are made annually, monthly, or quarterly, then the static factory constructors in the Ts class can be used for very easy creation of new series.
 
 ```java
 import timeseries.TestData;
