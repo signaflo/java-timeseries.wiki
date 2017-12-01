@@ -55,7 +55,7 @@ To get a 12 step ahead forecast, we call the forecast method with some number of
 Forecast forecast = model.forecast(12); // To specify the alpha significance level, add it as a second argument.
 ```
 
-Once we have the forecast, we can view it as a table. // Plotting of forecast needs to be updated.
+Once we have the forecast, we can view it as a table (plotting of forecast needs to be updated).
 
 ```java
 System.out.println(forecast);
