@@ -10,22 +10,26 @@ For an example, we'll use [debit cards](https://cran.r-project.org/web/packages/
 First, import the classes we discussed above.
 
 ```java
-import data.TestData;
-import timeseries.TimeSeries;
-import timeseries.models.Model;
-import timeseries.models.arima.Arima;
+import com.github.signaflo.timeseries.TestData;
+import com.github.signaflo.timeseries.TimeSeries;
+import com.github.signaflo.timeseries.forecast.Forecast;
+import com.github.signaflo.timeseries.model.Model;
+import com.github.signaflo.timeseries.model.arima.Arima;
+import com.github.signaflo.timeseries.model.arima.ArimaOrder;
+
+import static com.github.signaflo.data.visualization.Plots.plot
 ```
 
 Next, we follow step one and create the series.
 
 ```java
-TimeSeries timeSeries = TestData.debitcards();
+TimeSeries timeSeries = TestData.debitcards;
 ```
 
 For step two, we can specify any model order that we think is reasonable. Let's use what is referred to as the *airline model* from Box & Jenkins.
 
 ```java
-Arima.ModelOrder modelOrder = Arima.order(0, 1, 1, 0, 1, 1); # Note that intercept fitting will automatically be turned off
+ArimaOrder modelOrder = ArimaOrder.order(0, 1, 1, 0, 1, 1); // Note that intercept fitting will automatically be turned off
 ```
 
 Finally, for step three, we again use a static factory constructor to create the Arima model.
@@ -42,18 +46,17 @@ For example, in jshell or in a command line app, we can do the following.
 System.out.println(model.aic()); # Get and display the model AIC
 System.out.println(model.coefficients()); # Get and display the estimated coefficients
 System.out.println(java.util.Arrays.toString(model.stdErrors()));
-model.plotResiduals();
+plot(model.residuals);
 ```
 
 To get a 12 step ahead forecast, we call the forecast method with some number of periods ahead.
 
 ```java
-Forecast forecast = model.forecast(12); # To specify the alpha significance level, add it as a second argument.
+Forecast forecast = model.forecast(12); // To specify the alpha significance level, add it as a second argument.
 ```
 
-Once we have the forecast, we can view it as a table and as a plot.
+Once we have the forecast, we can view it as a table. // Plotting of forecast needs to be updated.
 
 ```java
 System.out.println(forecast);
-forecast.plot();
 ```
