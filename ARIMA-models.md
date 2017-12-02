@@ -43,10 +43,10 @@ Once we have our model, there are lots of useful methods we can call on it to ex
 For example, in jshell or in a command line app, we can do the following.
 
 ```java
-System.out.println(model.aic()); # Get and display the model AIC
-System.out.println(model.coefficients()); # Get and display the estimated coefficients
+System.out.println(model.aic()); // Get and display the model AIC
+System.out.println(model.coefficients()); // Get and display the estimated coefficients
 System.out.println(java.util.Arrays.toString(model.stdErrors()));
-plot(model.residuals);
+plot(model.predictionErrors());
 ```
 
 To get a 12 step ahead forecast, we call the forecast method with some number of periods ahead.
