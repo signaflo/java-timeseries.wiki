@@ -1,6 +1,6 @@
 ## Intro
 
-_java-timeseries_ is a pure java library enabling modeling and analysis of fixed interval, possibly periodic, time series.
+_java-timeseries_ is a pure java library enabling modeling and analysis of fixed interval, possibly periodic, time series. Once a time series is constructed a simple line chart of it may be produced, its autocorrelation function estimated, summary statistics computed, and models and predictions made using the ARIMA methodology.
 
 ## Future Development
 
