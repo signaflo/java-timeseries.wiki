@@ -12,9 +12,10 @@ Check out the aptly named 'streaming' branch for an idea of what's to come. The 
 ### Enhancements to ARIMA Modeling
 
 There are various areas for improvement to the ARIMA code.
-*When estimated moving average coefficients are non-invertible, they should immediately be converted to their invertible form.
-*Functionality for checking whether the coefficients of an ARIMA model are causal, stationary, and invertible should be implemented.
-*An automatic ARIMA function should be available. The completion of the streaming branch should open up the possibility for a unique implementation.
+
+* When estimated moving average coefficients are non-invertible, they should immediately be converted to their invertible form.
+* Functionality for checking whether the coefficients of an ARIMA model are causal, stationary, and invertible should be implemented.
+* An automatic ARIMA function should be available. The completion of the streaming branch should open up the possibility for a unique implementation.
 
 ### Unevenly Spaced Time Series
 
