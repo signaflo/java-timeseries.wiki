@@ -24,6 +24,7 @@ To build from source:
 $ git clone git@github.com:signaflo/java-timeseries.git
 $ cd java-timeseries
 $ ./gradlew clean build
+```
 
 Make sure Gradle is set to use JDK version 1.8 or above.
 
