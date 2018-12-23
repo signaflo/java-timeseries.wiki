@@ -3,6 +3,13 @@ The following is a simple example of how to build a time series, a model, and ma
 using such data.
 
 ```java
+import com.github.signaflo.math.stats.distributions.Normal;
+import com.github.signaflo.timeseries.TimePeriod;
+import com.github.signaflo.timeseries.TimeSeries;
+import com.github.signaflo.timeseries.model.arima.Arima;
+import com.github.signaflo.timeseries.model.arima.ArimaOrder;
+import com.github.signaflo.timeseries.forecast.Forecast;
+
 // First, we'll fill in 15 weeks worth of daily data with an extremely simple
 // simulated data generating process.
 Normal normal = new Normal(); // Create a normal distribution with mean 0 an sd of 1.
