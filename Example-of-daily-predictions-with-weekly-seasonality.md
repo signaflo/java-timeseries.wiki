@@ -24,7 +24,7 @@ TimePeriod day = TimePeriod.oneDay();
 
 TimeSeries series = TimeSeries.from(day, values);
 
-// Third, we'll create a ArimaOrder with a seasonal component.
+// Third, we'll create an ArimaOrder with a seasonal component.
 ArimaOrder order = ArimaOrder.order(0, 0, 0, 1, 1, 1);
 
 // Fourth, we create an ARIMA model with the series, the order,
