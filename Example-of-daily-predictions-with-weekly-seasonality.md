@@ -12,7 +12,8 @@ for (int i = 0; i < values.length; i++) {
   values[i] = normal.rand();
 }
 
-for (int fri = 4; fri < values.length; fri += 7) { // Assumes Monday corresponds to 0.
+// Assumes Monday corresponds to 0.
+for (int fri = 4; fri < values.length; fri += 7) {
   values[fri] += 1.0;
   values[fri + 1] += 2.0;
   values[fri + 2] -= 1.0;
@@ -26,7 +27,8 @@ TimeSeries series = TimeSeries.from(day, values);
 // Third, we'll create a ArimaOrder with a seasonal component.
 ArimaOrder order = ArimaOrder.order(0, 0, 0, 1, 1, 1);
 
-// Fourth, we create an ARIMA model with the series, the order, and the weekly seasonality.
+// Fourth, we create an ARIMA model with the series, the order,
+// and the weekly seasonality.
 
 TimePeriod week = TimePeriod.oneWeek();
 
