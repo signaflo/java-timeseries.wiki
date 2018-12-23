@@ -3,7 +3,8 @@ The following is a simple example of how to build a time series, a model, and ma
 using such data.
 
 ```java
-// First, we'll fill in 15 weeks worth of daily data with an extremely simple simulated data generating process.
+// First, we'll fill in 15 weeks worth of daily data with an extremely simple
+// simulated data generating process.
 Normal normal = new Normal(); // Create a normal distribution with mean 0 an sd of 1.
 
 double[] values = new double[105];
