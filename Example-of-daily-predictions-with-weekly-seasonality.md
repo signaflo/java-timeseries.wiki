@@ -32,7 +32,7 @@ ArimaOrder order = ArimaOrder.order(0, 0, 0, 1, 1, 1);
 
 TimePeriod week = TimePeriod.oneWeek();
 
-ArimaModel model = Arima.model(series, order, week);
+Arima model = Arima.model(series, order, week);
 
 // Finally, generate a forecast for next week using the model
 
